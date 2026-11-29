@@ -15,7 +15,7 @@
      provider here when one is connected (e.g. a Formspree / provider
      POST URL). While it is empty, the form honestly tells the visitor
      that sign-up is not connected yet and collects nothing. */
-  var NEWSLETTER_ENDPOINT = "";
+  var NEWSLETTER_ENDPOINT = "https://formsubmit.co/ajax/rajashahnawaz5994@gmail.com";
 
   /* Root prefix of the site, derived from this script's own URL so the
      same file works from /, /categories/ and /posts/. */
@@ -509,10 +509,10 @@
   }
 
   /* ---------------- Newsletter form ----------------
-     Honest by design: success is shown ONLY after the connected email
-     provider's endpoint confirms the subscription. With no endpoint
-     configured, the visitor is told plainly that sign-up is not
-     connected yet and that no email was collected or stored. */
+     Connected 2026-11-29 (owner's instruction) to the owner's email
+     via FormSubmit's AJAX endpoint: each signup is delivered to
+     rajashahnawaz5994@gmail.com. Success is shown ONLY after the
+     endpoint confirms receipt; failures show an honest error. */
   function validateEmail(email) {
     return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(String(email || "").trim());
   }
@@ -544,11 +544,11 @@
       fetch(NEWSLETTER_ENDPOINT, {
         method: "POST",
         headers: { "Content-Type": "application/json", "Accept": "application/json" },
-        body: JSON.stringify({ email: email })
+        body: JSON.stringify({ email: email, _subject: "New newsletter signup — The Best DIY Home", _template: "table" })
       }).then(function (res) {
         if (res && res.ok) {
           setNewsMsg("success",
-            "Thank you — your subscription is confirmed. Fresh DIY ideas are on their way to your inbox.");
+            "Thank you — you are on the list. We will email you when new DIY guides are published.");
           newsForm.reset();
         } else {
           setNewsMsg("error",
