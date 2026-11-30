@@ -6,6 +6,45 @@
    ============================================================ */
 window.ARTICLES = [
   {
+    "title": "37+ Christmas Tree Decorating Ideas 2026 for a Festive Home",
+    "url": "posts/christmas-tree-decorating-ideas-2026.html",
+    "category": "Seasonal Home Decor",
+    "categoryUrl": "categories/seasonal-home-decor.html",
+    "image": "assets/images/tree-hero.jpg",
+    "imageAlt": "Christmas tree decorated with red and silver baubles, warm white lights and wrapped gifts underneath against a plain wall",
+    "excerpt": "37 Christmas tree decorating ideas for a festive home — classic red and gold, snowy flocked branches, rustic woodland themes, ribbon cascades, warm lights, toppers, garlands and tree skirts — each idea with an inspiration photo.",
+    "datePublished": "2026-11-30",
+    "readTime": "About 16 min read (estimated)",
+    "keywords": "christmas tree decorating ideas, christmas tree themes, decorated christmas tree, flocked christmas tree, christmas tree ribbon, christmas tree topper, christmas tree skirt, christmas tree garland, festive tree decor 2026",
+    "status": "published"
+  },
+  {
+    "title": "35 Christmas Table Decor Ideas 2026: Elegant Centerpieces & Candlelight",
+    "url": "posts/christmas-table-decor-ideas-2026.html",
+    "category": "Seasonal Home Decor",
+    "categoryUrl": "categories/seasonal-home-decor.html",
+    "image": "assets/images/table-hero.jpg",
+    "imageAlt": "Christmas dinner table with woven charger plates, black dinner plates, cream napkins tied with twine, a greenery runner and white pillar candles",
+    "excerpt": "35 Christmas table decor ideas — elegant centrepieces, candlelight, garland runners, charger plates, napkin styling and festive place settings for a Christmas dinner table that feels special — each idea with a photo.",
+    "datePublished": "2026-11-30",
+    "readTime": "About 15 min read (estimated)",
+    "keywords": "christmas table decor, christmas table setting, christmas centerpiece, christmas tablescape, christmas candlelight table, christmas place setting, christmas napkin folding, festive table decorations 2026",
+    "status": "published"
+  },
+  {
+    "title": "30+ DIY Christmas Wreath Ideas 2026 for Your Front Door",
+    "url": "posts/diy-christmas-wreath-ideas-2026.html",
+    "category": "Seasonal Home Decor",
+    "categoryUrl": "categories/seasonal-home-decor.html",
+    "image": "assets/images/wreath-hero.jpg",
+    "imageAlt": "Fresh evergreen Christmas wreath with dark berry clusters and a large red striped bow on a red-framed glass front door",
+    "excerpt": "30 DIY Christmas wreath ideas for your front door — pinecone, bauble, eucalyptus, dried orange, burlap, grapevine, paper, yarn and berry wreaths you can make yourself — each idea with a photo and simple guidance.",
+    "datePublished": "2026-11-30",
+    "readTime": "About 14 min read (estimated)",
+    "keywords": "diy christmas wreath, christmas wreath ideas, front door christmas wreath, pinecone wreath, bauble wreath, eucalyptus wreath, burlap wreath, handmade christmas wreath 2026",
+    "status": "published"
+  },
+  {
     "title": "35+ Small Living Room Ideas for Apartments",
     "url": "posts/small-living-room-ideas-for-apartments.html",
     "category": "Budget Living Room Makeover",
