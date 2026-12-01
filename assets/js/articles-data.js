@@ -6,6 +6,45 @@
    ============================================================ */
 window.ARTICLES = [
   {
+    "title": "35 Dollar Store Christmas Decor Ideas 2026 on a Budget",
+    "url": "posts/dollar-store-christmas-decor-ideas-2026.html",
+    "category": "Dollar Store DIY Decor",
+    "categoryUrl": "categories/dollar-store-diy-decor.html",
+    "image": "assets/images/dollar-hero.jpg",
+    "imageAlt": "Fireplace mantel decorated with a green garland, candles, a small wooden tree figure and a Merry and Bright chalkboard sign, with a small lit tree beside the fire",
+    "excerpt": "35 dollar store Christmas decor ideas on a budget — candles in glass jars, baubles piled in a bowl, garlands, wreaths, fairy lights in mason jars, paper snowflakes, figurines and simple festive table touches — each idea with an inspiration photo.",
+    "datePublished": "2026-12-01",
+    "readTime": "About 15 min read (estimated)",
+    "keywords": "dollar store christmas decor, budget christmas decor, cheap christmas decorations, dollar store christmas ideas, christmas decor on a budget 2026",
+    "status": "published"
+  },
+  {
+    "title": "35+ Christmas Mantel Decor Ideas 2026 in Classic, Modern & Rustic Styles",
+    "url": "posts/christmas-mantel-decor-ideas-2026.html",
+    "category": "Seasonal Home Decor",
+    "categoryUrl": "categories/seasonal-home-decor.html",
+    "image": "assets/images/mantel-hero.jpg",
+    "imageAlt": "Ornate stone fireplace mantel draped with a lush Christmas garland of gold, copper and blush baubles and warm fairy lights, with a decorated tree at the side",
+    "excerpt": "35 Christmas mantel decor ideas in classic, modern and rustic styles — garlands, stockings, taper candles, wreaths above the mantel, mirrors, nutcrackers and Santa figurines — each idea with an inspiration photo.",
+    "datePublished": "2026-12-01",
+    "readTime": "About 15 min read (estimated)",
+    "keywords": "christmas mantel decor ideas, fireplace mantel christmas, christmas garland mantel, stockings on mantel, rustic christmas mantel, modern christmas mantel 2026",
+    "status": "published"
+  },
+  {
+    "title": "35 Christmas Home Decor Ideas 2026 — A Room-by-Room Guide",
+    "url": "posts/christmas-home-decor-ideas-2026.html",
+    "category": "Seasonal Home Decor",
+    "categoryUrl": "categories/seasonal-home-decor.html",
+    "image": "assets/images/room-hero.jpg",
+    "imageAlt": "Living room Christmas tree covered in gold baubles and poinsettia decorations beside a garland-wrapped column with fairy lights and wrapped gifts",
+    "excerpt": "35 Christmas home decor ideas for 2026, room by room — living room, front door and porch, kitchen, dining room, bedroom, staircase, hallway and windows — each idea with an inspiration photo.",
+    "datePublished": "2026-12-01",
+    "readTime": "About 15 min read (estimated)",
+    "keywords": "christmas home decor ideas, christmas decor room by room, christmas living room ideas, christmas entryway decor, christmas kitchen decor, christmas bedroom decor 2026",
+    "status": "published"
+  },
+  {
     "title": "37+ Christmas Tree Decorating Ideas 2026 for a Festive Home",
     "url": "posts/christmas-tree-decorating-ideas-2026.html",
     "category": "Seasonal Home Decor",
