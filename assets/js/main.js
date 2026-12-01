@@ -11,10 +11,10 @@
 (function () {
   "use strict";
 
-  /* Newsletter integration point: paste the form endpoint of the email
-     provider here when one is connected (e.g. a Formspree / provider
-     POST URL). While it is empty, the form honestly tells the visitor
-     that sign-up is not connected yet and collects nothing. */
+  /* Newsletter sign-ups POST as JSON to this FormSubmit AJAX endpoint
+     for the owner's email address. The form shows its success message
+     only when the endpoint responds OK; failures show an error and
+     nothing is collected silently. */
   var NEWSLETTER_ENDPOINT = "https://formsubmit.co/ajax/rajashahnawaz5994@gmail.com";
 
   /* Root prefix of the site, derived from this script's own URL so the
@@ -372,6 +372,14 @@
       mCatToggle.setAttribute("aria-expanded", open ? "false" : "true");
       mCatList.hidden = open;
     });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" &&
+          mCatToggle.getAttribute("aria-expanded") === "true") {
+        mCatToggle.setAttribute("aria-expanded", "false");
+        mCatList.hidden = true;
+        mCatToggle.focus();
+      }
+    });
   }
 
   /* Mobile Seasonal Decor submenu: same Christmas/New Year menu as
@@ -383,6 +391,14 @@
       var open = mSubToggle.getAttribute("aria-expanded") === "true";
       mSubToggle.setAttribute("aria-expanded", open ? "false" : "true");
       mSub.hidden = open;
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" &&
+          mSubToggle.getAttribute("aria-expanded") === "true") {
+        mSubToggle.setAttribute("aria-expanded", "false");
+        mSub.hidden = true;
+        mSubToggle.focus();
+      }
     });
   }
 
