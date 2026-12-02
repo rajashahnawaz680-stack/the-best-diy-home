@@ -6,6 +6,45 @@
    ============================================================ */
 window.ARTICLES = [
   {
+    "title": "30+ DIY Christmas Ornaments 2026: Easy Weekend Crafts",
+    "url": "posts/diy-christmas-ornaments-easy-weekend-crafts-2026.html",
+    "category": "Seasonal Home Decor",
+    "categoryUrl": "categories/seasonal-home-decor.html",
+    "image": "assets/images/orncraft-hero.jpg",
+    "imageAlt": "Flat-lay of a DIY Christmas craft table with white clay star and tree ornaments, pinecones, candles, ribbons, twine and scissors on brown paper",
+    "excerpt": "30 easy DIY Christmas ornament crafts for one weekend — salt-dough stars, cinnamon sticks, dried orange slices, pinecones, clay, paper and yarn, each with a photo.",
+    "datePublished": "2026-12-02",
+    "readTime": "About 14 min read (estimated)",
+    "keywords": "diy christmas ornaments, easy christmas crafts, homemade christmas ornaments, weekend christmas crafts, handmade ornaments 2026",
+    "status": "published"
+  },
+  {
+    "title": "30+ DIY Christmas Ornaments 2026 for a Handmade Tree",
+    "url": "posts/diy-christmas-ornaments-handmade-tree-2026.html",
+    "category": "Seasonal Home Decor",
+    "categoryUrl": "categories/seasonal-home-decor.html",
+    "image": "assets/images/orntree-hero.jpg",
+    "imageAlt": "Living room with a fully decorated Christmas tree in red, white and gold baubles and warm lights beside a sofa",
+    "excerpt": "30 handmade Christmas ornament ideas that dress one tree as a coordinated set — crochet, felt, clay, paper and pinecone ornaments, garlands and finishing touches, each with a photo.",
+    "datePublished": "2026-12-02",
+    "readTime": "About 14 min read (estimated)",
+    "keywords": "handmade christmas ornaments, christmas tree ornaments handmade, coordinated christmas tree, crochet ornaments, felt ornaments, handmade tree decor 2026",
+    "status": "published"
+  },
+  {
+    "title": "35 Dollar Store Christmas Decor Ideas 2026: Pretty Mantels for Less",
+    "url": "posts/dollar-store-christmas-decor-pretty-mantels-2026.html",
+    "category": "Dollar Store DIY Decor",
+    "categoryUrl": "categories/dollar-store-diy-decor.html",
+    "image": "assets/images/pmantel-hero.jpg",
+    "imageAlt": "Fireplace mantel draped with a lit Christmas garland, with red stockings hanging below and a floral armchair beside the fire",
+    "excerpt": "35 pretty Christmas mantel ideas built from dollar-store finds — garlands, LED candles, lanterns, stockings, mini villages and snow globes, each with an inspiration photo.",
+    "datePublished": "2026-12-02",
+    "readTime": "About 15 min read (estimated)",
+    "keywords": "dollar store christmas mantel, pretty mantel for less, budget mantel decor, dollar store fireplace decor, christmas mantel on a budget 2026",
+    "status": "published"
+  },
+  {
     "title": "35 Dollar Store Christmas Decor Ideas 2026 on a Budget",
     "url": "posts/dollar-store-christmas-decor-ideas-2026.html",
     "category": "Dollar Store DIY Decor",
