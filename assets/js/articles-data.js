@@ -6,6 +6,45 @@
    ============================================================ */
 window.ARTICLES = [
   {
+    "title": "37+ Christmas Living Room Ideas 2026 for a Festive Glow",
+    "url": "posts/christmas-living-room-decor.html",
+    "category": "Seasonal Home Decor",
+    "categoryUrl": "categories/seasonal-home-decor.html",
+    "image": "assets/images/room2-hero.jpg",
+    "imageAlt": "Christmas living room with a decorated tree, a fireplace with stockings, leather sofas and warm lamplight",
+    "excerpt": "37 Christmas living room decor ideas for a festive glow — cushions and throws on the sofa, coffee table styling, candles and lanterns, window lights, shelves and cosy finishing touches, each with a photo.",
+    "datePublished": "2026-12-05",
+    "readTime": "About 16 min read (estimated)",
+    "keywords": "christmas living room decor, christmas living room ideas, festive living room, christmas cushions, christmas coffee table decor, christmas window lights, cozy christmas living room 2026",
+    "status": "published"
+  },
+  {
+    "title": "32 Winter Wonderland Christmas Decor Ideas 2026",
+    "url": "posts/winter-wonderland-christmas-decor.html",
+    "category": "Seasonal Home Decor",
+    "categoryUrl": "categories/seasonal-home-decor.html",
+    "image": "assets/images/winter-hero.jpg",
+    "imageAlt": "White living room with a flocked Christmas tree decorated with white baubles and a large white bow beside a curved white sofa",
+    "excerpt": "32 winter wonderland Christmas decor ideas in white, silver and ice blue — frosty trees, mantels, dinner tables, bedrooms, hallways and windows, each with an inspiration photo.",
+    "datePublished": "2026-12-05",
+    "readTime": "About 15 min read (estimated)",
+    "keywords": "winter wonderland christmas decor, white christmas decor, silver christmas decorations, ice blue christmas decor, frosty christmas, white and silver christmas ideas 2026",
+    "status": "published"
+  },
+  {
+    "title": "30+ DIY Christmas Ornaments 2026 to Make at Home",
+    "url": "posts/diy-christmas-ornaments.html",
+    "category": "Seasonal Home Decor",
+    "categoryUrl": "categories/seasonal-home-decor.html",
+    "image": "assets/images/ornhome-hero.jpg",
+    "imageAlt": "Craft table flat lay with handmade white star ornaments, pinecones, candles, ribbon and clear baubles on brown paper",
+    "excerpt": "30 DIY Christmas ornaments to make at home from everyday things — pasta, coffee filters, old sweaters, socks, buttons, jar lids, paper and fabric scraps, each with a photo.",
+    "datePublished": "2026-12-05",
+    "readTime": "About 14 min read (estimated)",
+    "keywords": "diy christmas ornaments, homemade christmas ornaments, christmas ornaments to make at home, easy diy christmas ornaments, christmas crafts from household items 2026",
+    "status": "published"
+  },
+  {
     "title": "30+ DIY Christmas Ornaments 2026: Easy Weekend Crafts",
     "url": "posts/diy-christmas-ornaments-easy-weekend-crafts-2026.html",
     "category": "Seasonal Home Decor",
