@@ -634,3 +634,51 @@ form button:hover{background:var(--green-dark)}
 .mobile-sub[hidden]{display:none}
 .mobile-sub li a{display:block;padding:9px 6px 9px 22px;text-decoration:none;
   color:var(--muted);font-size:.95rem;border-bottom:1px solid var(--border)}
+
+/* ---------- v7: article inner format (2026-12-05) ----------
+   Article pages only: content column + 300px sticky right sidebar,
+   full natural-height article photos (no crop/zoom), per-idea
+   Pinterest save line, italic captions and styling-tip paragraphs.
+   All selectors are scoped under .article-wrap, which exists only
+   on article pages, so homepage/category cards keep their look. */
+.article-wrap{max-width:var(--max)}
+.article-layout{display:flex;gap:34px;align-items:flex-start}
+.article-layout>article{flex:1 1 auto;min-width:0}
+.article-wrap h1{font-size:2.8rem;line-height:1.2}
+.article-hero{aspect-ratio:auto}
+.article-hero img{height:auto;object-fit:initial}
+.article-photo img{aspect-ratio:auto;height:auto;object-fit:initial}
+.article-body h3.idea-heading{font-size:1.5rem;line-height:1.3;margin:1.6em 0 .45em;scroll-margin-top:160px}
+.idea-save{margin:0 0 4px;font-size:.95rem}
+.idea-save a{color:#E60023;font-weight:600;text-decoration:none}
+.idea-save a:hover{color:#C8001E;text-decoration:underline}
+.article-photo figcaption.idea-caption{font-style:italic;font-size:.9rem}
+.styling-tip{background:var(--sage-tint);border-left:4px solid var(--terra);
+  border-radius:10px;padding:13px 18px;font-size:.98rem;margin:0 0 1em}
+.styling-tip strong{color:var(--green-dark)}
+.article-sidebar{flex:0 0 300px;width:300px;position:sticky;top:150px;margin-top:26px}
+.sidebar-box{background:var(--surface);border:1px solid var(--border);
+  border-radius:16px;padding:20px;box-shadow:var(--shadow-sm)}
+.sidebar-title{font-size:1.18rem;margin:0 0 14px}
+.related-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:14px}
+.related-list a{display:flex;gap:12px;align-items:center;text-decoration:none;
+  color:var(--charcoal);font-weight:600;font-size:.95rem;line-height:1.35}
+.related-list a:hover{color:var(--green)}
+.related-list img{width:74px;height:74px;object-fit:cover;border-radius:10px;flex:none}
+.follow-pinterest-btn{display:flex;align-items:center;justify-content:center;gap:9px;
+  background:#E60023;color:#fff;font-weight:600;font-size:.98rem;padding:12px 20px;
+  border-radius:999px;text-decoration:none;margin-top:18px;box-shadow:var(--shadow-sm);
+  transition:background .2s ease,transform .2s ease,box-shadow .2s ease}
+.follow-pinterest-btn:hover{background:#C8001E;color:#fff;transform:translateY(-1px);box-shadow:var(--shadow-md)}
+.follow-pinterest-btn .pin-icon{width:19px;height:19px;flex:none;fill:#fff}
+@media (max-width:1024px){
+  .article-wrap h1{font-size:2.2rem}
+  .article-layout{flex-direction:column}
+  .article-sidebar{position:static;width:100%;flex:none;margin-top:8px}
+}
+@media (max-width:768px){
+  .article-wrap h1{font-size:1.85rem}
+}
+@media (max-width:480px){
+  .article-wrap h1{font-size:1.55rem}
+}
