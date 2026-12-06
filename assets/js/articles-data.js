@@ -6,6 +6,45 @@
    ============================================================ */
 window.ARTICLES = [
   {
+    "title": "30+ Boho Bedroom Decor Ideas 2027 for a Cozy Look",
+    "url": "posts/boho-bedroom-decor.html",
+    "category": "Bedroom Makeover",
+    "categoryUrl": "categories/bedroom-makeover.html",
+    "image": "assets/images/boho-hero.jpg",
+    "imageAlt": "Boho bedroom with a white bed, a macramé wall hanging, trailing green plants and a shelf of small potted plants above the bed",
+    "excerpt": "32 boho bedroom decor ideas for a cozy 2027 look — rattan, macramé, linen, jute and plants layered into a warm, relaxed bedroom.",
+    "datePublished": "2026-12-06",
+    "readTime": "About 15 min read (estimated)",
+    "keywords": "boho bedroom decor, boho bedroom ideas, rattan headboard, macramé decor, linen bedding, jute rug, rattan furniture, bohemian bedroom, earthy bedroom decor, cozy bedroom ideas",
+    "status": "published"
+  },
+  {
+    "title": "30 Winter Wonderland Hallway Decor Ideas for Christmas",
+    "url": "posts/winter-wonderland-hallway-decor.html",
+    "category": "Seasonal Home Decor",
+    "categoryUrl": "categories/seasonal-home-decor.html",
+    "image": "assets/images/hall-hero.jpg",
+    "imageAlt": "Hallway with ice-blue walls decorated with hanging white paper snowflakes, white pom-pom strings and frosted garland swags below the windows",
+    "excerpt": "30 winter wonderland hallway decor ideas in white, silver and ice blue — frosty garlands, wreaths, snowflakes, candles and fairy lights for the banister, console, doors, ceiling and windows, each with a styling tip.",
+    "datePublished": "2026-12-06",
+    "readTime": "About 14 min read (estimated)",
+    "keywords": "winter wonderland hallway decorations, winter wonderland hallway decor, white christmas hallway, silver hallway decorations, ice blue christmas hallway, frosty hallway ideas, christmas staircase decor, hallway console table christmas",
+    "status": "published"
+  },
+  {
+    "title": "30 Bow Cabinet Decor Ideas for a Festive Christmas",
+    "url": "posts/bow-cabinet-decor.html",
+    "category": "Seasonal Home Decor",
+    "categoryUrl": "categories/seasonal-home-decor.html",
+    "image": "assets/images/bow-hero.jpg",
+    "imageAlt": "Festive white kitchen with big red velvet bows tied on the upper cabinet doors and greenery on the counter",
+    "excerpt": "30 Christmas bow ideas for cabinets — red velvet, plaid, burlap and satin ribbon bows for kitchen doors, knobs, drawer pulls and handles, plus the vanity, laundry room and china cabinet.",
+    "datePublished": "2026-12-06",
+    "readTime": "About 15 min read (estimated)",
+    "keywords": "bows on cabinets, cabinet bow decor, christmas bows on cabinets, ribbon bows kitchen cabinets, bow cabinet decor ideas, christmas kitchen cabinet bows",
+    "status": "published"
+  },
+  {
     "title": "37+ Christmas Living Room Ideas 2026 for a Festive Glow",
     "url": "posts/christmas-living-room-decor.html",
     "category": "Seasonal Home Decor",
