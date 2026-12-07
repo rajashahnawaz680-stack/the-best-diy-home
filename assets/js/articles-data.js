@@ -6,6 +6,19 @@
    ============================================================ */
 window.ARTICLES = [
   {
+    "title": "30+ Apartment Balcony Decor Ideas 2027 for Small Spaces",
+    "url": "posts/apartment-balcony-decor.html",
+    "category": "Renter-Friendly Decor",
+    "categoryUrl": "categories/renter-friendly-decor.html",
+    "image": "assets/images/balc-hero.jpg",
+    "imageAlt": "Small apartment balcony at dusk with a light blue round table and chair, an iron railing and warm string lights",
+    "excerpt": "32 apartment balcony decor ideas for small spaces — foldable bistro sets, railing planters, vertical gardens, privacy screens, string lights and cozy textiles that turn a compact balcony into a favorite seat.",
+    "datePublished": "2026-12-07",
+    "readTime": "About 15 min read (estimated)",
+    "keywords": "apartment balcony decor, small balcony ideas, balcony decorating ideas, balcony garden, balcony privacy screen, balcony string lights, railing planters, small balcony furniture, balcony makeover, renter friendly balcony",
+    "status": "published"
+  },
+  {
     "title": "30+ Boho Bedroom Decor Ideas 2027 for a Cozy Look",
     "url": "posts/boho-bedroom-decor.html",
     "category": "Bedroom Makeover",
