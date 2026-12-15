@@ -6,6 +6,19 @@
    ============================================================ */
 window.ARTICLES = [
   {
+      "title": "30+ Laundry Room Makeover Ideas for Top-Load Washers",
+      "url": "posts/laundry-room-makeover.html",
+      "category": "Small Bathroom Makeover",
+      "categoryUrl": "categories/small-bathroom-makeover.html",
+      "image": "assets/images/laundry-hero.jpg",
+      "imageAlt": "Bright laundry room with a white top-load washer and matching dryer side by side under two open wooden shelves holding woven baskets, glass jars, folded towels and eucalyptus",
+      "excerpt": "32 laundry room makeover ideas for top-load washers — shelves above the lid, folding counters beside the machine, sorting hampers, drying racks and budget decor for small laundry rooms.",
+      "datePublished": "2026-12-15",
+      "readTime": "About 15 min read (estimated)",
+      "keywords": "laundry room makeover, top load washer laundry room, laundry room ideas, small laundry room, laundry room storage, shelves above washer, laundry folding counter, laundry room decor, budget laundry room makeover",
+      "status": "published"
+  },
+  {
     "title": "30+ Apartment Balcony Decor Ideas 2027 for Small Spaces",
     "url": "posts/apartment-balcony-decor.html",
     "category": "Renter-Friendly Decor",
