@@ -6,6 +6,19 @@
    ============================================================ */
 window.ARTICLES = [
   {
+    "title": "30+ Cozy Bedroom Decor Ideas 2027 for a Warm Look",
+    "url": "posts/cozy-bedroom-decor.html",
+    "category": "Bedroom Makeover",
+    "categoryUrl": "categories/bedroom-makeover.html",
+    "image": "assets/images/cozy-bedroom-hero.jpg",
+    "imageAlt": "A cozy warm bedroom with a layered cream bed, chunky knit throw, terracotta cushions, warm wood bedside tables and glowing amber lamps beneath framed abstract wall art.",
+    "excerpt": "32 cozy bedroom decor ideas for a warm 2027 look — layered bedding, amber lamps, linen curtains, woven rugs, velvet cushions and warm wood touches.",
+    "datePublished": "2026-12-16",
+    "readTime": "About 15 min read (estimated)",
+    "keywords": "cozy bedroom decor, cozy bedroom ideas, warm bedroom decor, layered bedding, bedroom lighting, linen curtains, bedroom rug ideas, velvet cushions, warm wood bedroom, cozy bedroom makeover",
+    "status": "published"
+  },
+  {
       "title": "30+ Laundry Room Makeover Ideas for Top-Load Washers",
       "url": "posts/laundry-room-makeover.html",
       "category": "Small Bathroom Makeover",
