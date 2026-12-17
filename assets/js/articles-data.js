@@ -6,6 +6,19 @@
    ============================================================ */
 window.ARTICLES = [
   {
+      "title": "30+ Small Bathroom Makeover Ideas 2027 on a Budget",
+      "url": "posts/small-bathroom-makeover.html",
+      "category": "Small Bathroom Makeover",
+      "categoryUrl": "categories/small-bathroom-makeover.html",
+      "image": "assets/images/small-bathroom-hero.jpg",
+      "imageAlt": "Bright small bathroom with a warm wood fluted floating vanity, round brass-framed mirror, green trailing plants, white towels, and a glass-enclosed white-tiled shower with brass fixtures.",
+      "excerpt": "32 small bathroom makeover ideas on a budget for 2027 — peel-and-stick tiles, a sage vanity, brass mirrors, open shelves, woven storage and spa styling.",
+      "datePublished": "2026-12-17",
+      "readTime": "About 15 min read (estimated)",
+      "keywords": "small bathroom makeover, small bathroom ideas, budget bathroom makeover, peel and stick bathroom tiles, painted vanity, small bathroom storage, bathroom shelves above toilet, renter friendly bathroom, spa bathroom decor",
+      "status": "published"
+  },
+  {
     "title": "30+ Cozy Bedroom Decor Ideas 2027 for a Warm Look",
     "url": "posts/cozy-bedroom-decor.html",
     "category": "Bedroom Makeover",
