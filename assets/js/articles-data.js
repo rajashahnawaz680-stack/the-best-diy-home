@@ -6,6 +6,19 @@
    ============================================================ */
 window.ARTICLES = [
   {
+      "title": "30+ Handmade Home Decorations 2027 to Make Yourself",
+      "url": "posts/handmade-home-decorations.html",
+      "category": "Handmade Home Decorations",
+      "categoryUrl": "categories/handmade-home-decorations.html",
+      "image": "assets/images/handmade-hero.jpg",
+      "imageAlt": "A wooden shelf styled with handmade decorations including a cream macrame wall hanging, terracotta clay vases with dried stems and eucalyptus, woven baskets, lit candles and a trailing green plant against a cream wall.",
+      "excerpt": "32 handmade home decorations to make yourself for 2027 — macrame hangings, clay vases, crochet throws, paper flowers, wreaths and woven baskets.",
+      "datePublished": "2026-12-18",
+      "readTime": "About 15 min read (estimated)",
+      "keywords": "handmade home decorations, handmade decor ideas, macrame wall hanging, clay vases, crochet throw blanket, paper flowers, diy wreath ideas, handmade crafts for home, diy home decor",
+      "status": "published"
+  },
+  {
       "title": "30+ Small Bathroom Makeover Ideas 2027 on a Budget",
       "url": "posts/small-bathroom-makeover.html",
       "category": "Small Bathroom Makeover",
