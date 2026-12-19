@@ -6,6 +6,19 @@
    ============================================================ */
 window.ARTICLES = [
   {
+      "title": "30+ Boho Living Room Decor Ideas 2027 for a Cozy Look",
+      "url": "posts/boho-living-room-decor.html",
+      "category": "Budget Living Room Makeover",
+      "categoryUrl": "categories/budget-living-room-makeover.html",
+      "image": "assets/images/boho-living-hero.jpg",
+      "imageAlt": "A cozy boho living room with rattan furniture, a linen sofa layered with terracotta and cream cushions, woven rugs, macrame wall decor and leafy plants in warm daylight.",
+      "excerpt": "32 boho living room decor ideas for a cozy 2027 look — rattan chairs, macrame, layered rugs, floor cushions, plants and warm earthy textiles.",
+      "datePublished": "2026-12-19",
+      "readTime": "About 15 min read (estimated)",
+      "keywords": "boho living room decor, boho living room ideas, rattan living room, macrame wall hanging, layered rugs, floor cushions, boho home decor, cozy living room",
+      "status": "published"
+  },
+  {
       "title": "30+ Handmade Home Decorations 2027 to Make Yourself",
       "url": "posts/handmade-home-decorations.html",
       "category": "Handmade Home Decorations",
