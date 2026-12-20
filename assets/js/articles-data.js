@@ -6,6 +6,19 @@
    ============================================================ */
 window.ARTICLES = [
   {
+      "title": "30+ Small Kitchen Decor Ideas 2027 on a Budget",
+      "url": "posts/small-kitchen-decor.html",
+      "category": "Renter-Friendly Decor",
+      "categoryUrl": "categories/renter-friendly-decor.html",
+      "image": "assets/images/small-kitchen-hero.jpg",
+      "imageAlt": "A bright small kitchen with white cabinets, open wood shelves, a patterned runner rug, cafe curtains and potted herbs on the windowsill.",
+      "excerpt": "32 small kitchen decor ideas on a budget for 2027 — open shelves, peel-and-stick tiles, cafe curtains, runner rugs, herbs, thrifted ceramics and warm lighting.",
+      "datePublished": "2026-12-20",
+      "readTime": "About 15 min read (estimated)",
+      "keywords": "small kitchen decor, small kitchen ideas, budget kitchen decor, renter friendly kitchen, peel and stick backsplash, open kitchen shelves, small kitchen storage, cafe curtains kitchen, kitchen runner rug, thrifted kitchen decor",
+      "status": "published"
+  },
+  {
       "title": "30+ Boho Living Room Decor Ideas 2027 for a Cozy Look",
       "url": "posts/boho-living-room-decor.html",
       "category": "Budget Living Room Makeover",
