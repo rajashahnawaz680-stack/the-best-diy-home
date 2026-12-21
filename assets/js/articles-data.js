@@ -6,6 +6,19 @@
    ============================================================ */
 window.ARTICLES = [
   {
+      "title": "30+ Small Apartment Decor Ideas 2027 on a Budget",
+      "url": "posts/small-apartment-decor.html",
+      "category": "Renter-Friendly Decor",
+      "categoryUrl": "categories/renter-friendly-decor.html",
+      "image": "assets/images/small-apartment-hero.jpg",
+      "imageAlt": "Bright small apartment living room with a cream sofa, light woven rug, sheer curtains, houseplants and warm wood shelving and coffee table.",
+      "excerpt": "32 small apartment decor ideas on a budget for 2027 — sheer curtains, mirrors, peel-and-stick wallpaper, storage ottomans, plants and warm lighting.",
+      "datePublished": "2026-12-21",
+      "readTime": "About 15 min read (estimated)",
+      "keywords": "small apartment decor, small apartment ideas, budget apartment decor, renter friendly decor, studio apartment ideas, small space storage, peel and stick wallpaper, apartment balcony decor, small living room ideas",
+      "status": "published"
+  },
+  {
       "title": "30+ Small Kitchen Decor Ideas 2027 on a Budget",
       "url": "posts/small-kitchen-decor.html",
       "category": "Renter-Friendly Decor",
