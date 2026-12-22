@@ -6,6 +6,19 @@
    ============================================================ */
 window.ARTICLES = [
   {
+      "title": "30+ DIY Home Decor Ideas 2027 on a Budget",
+      "url": "posts/diy-home-decor.html",
+      "category": "Handmade Home Decorations",
+      "categoryUrl": "categories/handmade-home-decorations.html",
+      "image": "assets/images/diy-home-decor-hero.jpg",
+      "imageAlt": "Cozy living room styled with handmade DIY decor including a macrame wall hanging, gallery wall, painted terracotta vases and a rope basket.",
+      "excerpt": "32 DIY home decor ideas on a budget for 2027 — painted jars, rope baskets, gallery walls, cushion covers, candle holders and thrift flips.",
+      "datePublished": "2026-12-22",
+      "readTime": "About 15 min read (estimated)",
+      "keywords": "diy home decor, diy home decor ideas, budget home decor, handmade home decorations, diy decor on a budget, thrift flips, painted vases, rope basket, gallery wall, macrame wall hanging",
+      "status": "published"
+  },
+  {
       "title": "30+ Small Apartment Decor Ideas 2027 on a Budget",
       "url": "posts/small-apartment-decor.html",
       "category": "Renter-Friendly Decor",
