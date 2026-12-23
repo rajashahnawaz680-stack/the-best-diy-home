@@ -6,6 +6,19 @@
    ============================================================ */
 window.ARTICLES = [
   {
+      "title": "30+ Closet Organization Ideas 2027 for Small Spaces",
+      "url": "posts/closet-organization.html",
+      "category": "Renter-Friendly Decor",
+      "categoryUrl": "categories/renter-friendly-decor.html",
+      "image": "assets/images/closet-organization-hero.jpg",
+      "imageAlt": "A beautifully organized small closet with double hanging rails, labeled woven baskets, folded sweaters on shelves and a shoe rack below.",
+      "excerpt": "32 closet organization ideas for small spaces in 2027 — slim velvet hangers, double rails, labeled baskets, shelf dividers and door storage.",
+      "datePublished": "2026-12-23",
+      "readTime": "About 15 min read (estimated)",
+      "keywords": "closet organization, closet organization ideas, small closet organization, closet storage ideas, small space closet, renter friendly closet, slim hangers, double hanging rail, labeled baskets, shelf dividers",
+      "status": "published"
+  },
+  {
       "title": "30+ Bathroom Decor Ideas 2027 on a Budget",
       "url": "posts/bathroom-decor.html",
       "category": "Small Bathroom Makeover",
