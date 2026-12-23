@@ -6,6 +6,19 @@
    ============================================================ */
 window.ARTICLES = [
   {
+      "title": "30+ Bathroom Decor Ideas 2027 on a Budget",
+      "url": "posts/bathroom-decor.html",
+      "category": "Small Bathroom Makeover",
+      "categoryUrl": "categories/small-bathroom-makeover.html",
+      "image": "assets/images/bathroom-decor-hero.jpg",
+      "imageAlt": "Bright small bathroom styled on a budget with a sage green vanity, round brass mirror, white towels, woven baskets and eucalyptus.",
+      "excerpt": "32 bathroom decor ideas on a budget for 2027 — a sage vanity, brass mirrors, woven baskets, Turkish towels, plants and spa styling.",
+      "datePublished": "2026-12-23",
+      "readTime": "About 15 min read (estimated)",
+      "keywords": "bathroom decor, bathroom decor ideas, bathroom decor ideas on a budget, small bathroom decor, budget bathroom makeover, sage vanity, brass mirror, woven baskets, turkish towels, spa bathroom",
+      "status": "published"
+  },
+  {
       "title": "30+ DIY Home Decor Ideas 2027 on a Budget",
       "url": "posts/diy-home-decor.html",
       "category": "Handmade Home Decorations",
