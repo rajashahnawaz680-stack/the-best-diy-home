@@ -6,6 +6,32 @@
    ============================================================ */
 window.ARTICLES = [
   {
+      "title": "30+ Winter Living Room Decor Ideas 2027 for a Cozy Look",
+      "url": "posts/winter-living-room-decor.html",
+      "category": "Seasonal Home Decor",
+      "categoryUrl": "categories/seasonal-home-decor.html",
+      "image": "assets/images/winter-living-room-decor-hero.jpg",
+      "imageAlt": "A cozy winter living room with a glowing fireplace, chunky knit throws on the sofa, warm table lamps, layered rugs and evergreen garland on the mantel.",
+      "excerpt": "32 winter living room decor ideas for a cozy 2027 look — chunky knit throws, faux fur, candlelight, firewood, velvet curtains and warm lamps.",
+      "datePublished": "2026-12-24",
+      "readTime": "About 15 min read (estimated)",
+      "keywords": "winter living room decor, winter decor ideas for living room, cozy winter living room, winter home decor, chunky knit throw, faux fur pillows, fireplace decor winter, velvet curtains, candlelight decor, winter mantel",
+      "status": "published"
+  },
+  {
+      "title": "30+ Neutral Bedroom Decor Ideas 2027 for a Calm Look",
+      "url": "posts/neutral-bedroom-decor.html",
+      "category": "Bedroom Makeover",
+      "categoryUrl": "categories/bedroom-makeover.html",
+      "image": "assets/images/neutral-bedroom-decor-hero.jpg",
+      "imageAlt": "A calm neutral bedroom with cream layered bedding, a beige upholstered headboard, jute rug, linen curtains and warm wood nightstands.",
+      "excerpt": "32 neutral bedroom decor ideas for a calm 2027 look — cream bedding, beige linen, jute rugs, boucle chairs, warm wood and layered textures.",
+      "datePublished": "2026-12-24",
+      "readTime": "About 15 min read (estimated)",
+      "keywords": "neutral bedroom decor, neutral bedroom decor ideas, beige bedroom decor, cream bedroom ideas, calm bedroom decor, neutral bedding, jute rug bedroom, boucle chair, linen curtains, taupe bedroom",
+      "status": "published"
+  },
+  {
       "title": "30+ Closet Organization Ideas 2027 for Small Spaces",
       "url": "posts/closet-organization.html",
       "category": "Renter-Friendly Decor",
