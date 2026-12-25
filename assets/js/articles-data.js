@@ -6,6 +6,32 @@
    ============================================================ */
 window.ARTICLES = [
   {
+      "title": "30+ Kitchen Cabinet Organization Ideas 2027 for Storage",
+      "url": "posts/kitchen-cabinet-organization.html",
+      "category": "Renter-Friendly Decor",
+      "categoryUrl": "categories/renter-friendly-decor.html",
+      "image": "assets/images/kitchen-cabinet-organization-hero.jpg",
+      "imageAlt": "Beautifully organized open kitchen cabinets with clear blank glass jars, woven baskets, stacked white dishes and mugs on warm wood shelves.",
+      "excerpt": "32 kitchen cabinet organization ideas for 2027 — clear jars, tiered risers, pull-out baskets, corner turntables, door racks and under-sink storage.",
+      "datePublished": "2026-12-25",
+      "readTime": "About 15 min read (estimated)",
+      "keywords": "kitchen cabinet organization ideas, kitchen cabinet organization, kitchen cabinet storage ideas, cabinet organization ideas, small kitchen cabinet storage, renter friendly kitchen storage, corner cabinet organization, under sink cabinet organization, pantry cabinet organization, kitchen storage ideas 2027",
+      "status": "published"
+  },
+  {
+      "title": "30+ Apartment Bedroom Decor Ideas 2027 for Small Rooms",
+      "url": "posts/apartment-bedroom-decor.html",
+      "category": "Bedroom Makeover",
+      "categoryUrl": "categories/bedroom-makeover.html",
+      "image": "assets/images/apartment-bedroom-decor-hero.jpg",
+      "imageAlt": "Small apartment bedroom with a neatly made bed in the corner, peel-and-stick wallpaper, a slim desk by the window and warm layered lighting.",
+      "excerpt": "32 apartment bedroom decor ideas for small rooms in 2027 — renter-friendly storage, fold-down desks, peel-and-stick walls and layered lighting.",
+      "datePublished": "2026-12-25",
+      "readTime": "About 15 min read (estimated)",
+      "keywords": "apartment bedroom decor ideas, small apartment bedroom, renter friendly bedroom decor, tiny bedroom ideas, apartment bedroom storage, small bedroom layout, peel and stick wallpaper bedroom, studio apartment bedroom, bedroom decor for renters, small room decor ideas",
+      "status": "published"
+  },
+  {
       "title": "30+ Winter Living Room Decor Ideas 2027 for a Cozy Look",
       "url": "posts/winter-living-room-decor.html",
       "category": "Seasonal Home Decor",
