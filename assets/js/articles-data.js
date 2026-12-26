@@ -6,6 +6,32 @@
    ============================================================ */
 window.ARTICLES = [
   {
+      "title": "30+ Home Organization Ideas 2027 for a January Reset",
+      "url": "posts/home-organization-ideas.html",
+      "category": "Renter-Friendly Decor",
+      "categoryUrl": "categories/renter-friendly-decor.html",
+      "image": "assets/images/home-organization-ideas-hero.jpg",
+      "imageAlt": "Bright tidy organized home interior with a calm living room, woven storage baskets, clear shelves and a neat entryway in natural daylight.",
+      "excerpt": "32 home organization ideas for 2027 — entryway drop zones, clear pantry bins, closet baskets, bathroom carts, laundry sorting and a paperwork file box.",
+      "datePublished": "2026-12-26",
+      "readTime": "About 15 min read (estimated)",
+      "keywords": "home organization ideas, home organization, january reset organization, renter friendly organization ideas, budget home organization, small home organization ideas, whole home organization, declutter and organize home, organization ideas for small spaces, january home reset",
+      "status": "published"
+  },
+  {
+      "title": "30+ Boho Apartment Decor Ideas 2027 for a Cozy Home",
+      "url": "posts/boho-apartment-decor.html",
+      "category": "Renter-Friendly Decor",
+      "categoryUrl": "categories/renter-friendly-decor.html",
+      "image": "assets/images/boho-apartment-decor-hero.jpg",
+      "imageAlt": "Cozy boho apartment living room with a cream sofa, macrame wall hanging, rattan chair, layered patterned rug, woven baskets and trailing green plants.",
+      "excerpt": "32 boho apartment decor ideas for a cozy home in 2027 — macrame walls, rattan furniture, woven baskets, trailing plants and layered textiles for renters.",
+      "datePublished": "2026-12-26",
+      "readTime": "About 15 min read (estimated)",
+      "keywords": "boho apartment decor ideas, boho apartment decor, boho rental apartment, renter friendly boho decor, boho living room apartment, small boho apartment, boho studio apartment ideas, macrame wall hanging decor, rattan furniture boho home, cozy boho home decor",
+      "status": "published"
+  },
+  {
       "title": "30+ Kitchen Cabinet Organization Ideas 2027 for Storage",
       "url": "posts/kitchen-cabinet-organization.html",
       "category": "Renter-Friendly Decor",
