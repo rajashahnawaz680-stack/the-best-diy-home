@@ -6,6 +6,32 @@
    ============================================================ */
 window.ARTICLES = [
   {
+      "title": "30+ Cozy Winter Bedroom Ideas 2027 for Warm Nights",
+      "url": "posts/cozy-winter-bedroom.html",
+      "category": "Seasonal Home Decor",
+      "categoryUrl": "categories/seasonal-home-decor.html",
+      "image": "assets/images/cozy-winter-bedroom-hero.jpg",
+      "imageAlt": "Cozy winter bedroom with layered cream and rust bedding, wool blankets, warm bedside lamps, a sheepskin rug and deep green cushions.",
+      "excerpt": "32 cozy winter bedroom ideas for warm nights in 2027 — flannel sheets, sherpa duvets, wool blankets, sheepskin rugs and warm lamplight.",
+      "datePublished": "2026-12-27",
+      "readTime": "About 15 min read (estimated)",
+      "keywords": "cozy winter bedroom ideas, cozy winter bedroom, winter bedroom decor, warm winter bedding ideas, winter bedroom makeover, cozy bedroom winter decor, flannel sheets winter bedroom, sheepskin rug bedroom, velvet curtains winter bedroom, warm bedroom lighting ideas",
+      "status": "published"
+  },
+  {
+      "title": "30+ Handmade Wall Decor Ideas 2027 for Cozy Homes",
+      "url": "posts/handmade-wall-decor.html",
+      "category": "DIY Wall Decor",
+      "categoryUrl": "categories/diy-wall-decor.html",
+      "image": "assets/images/handmade-wall-decor-hero.jpg",
+      "imageAlt": "Cozy living room wall decorated with handmade wall decor including a woven tapestry, macrame feathers, clay tiles and trailing plants above a cream sofa.",
+      "excerpt": "32 handmade wall decor ideas for cozy homes in 2027 — knotted rope, clay tiles, woven tapestries, crochet mandalas and painted plates to make on a budget.",
+      "datePublished": "2026-12-27",
+      "readTime": "About 15 min read (estimated)",
+      "keywords": "handmade wall decor ideas, handmade wall decor, diy handmade wall art, handmade wall hanging ideas, cozy handmade home decor, budget handmade wall decor, macrame feather wall hanging, clay wall tiles diy, woven tapestry wall decor, crochet mandala wall hanging",
+      "status": "published"
+  },
+  {
       "title": "30+ Home Organization Ideas 2027 for a January Reset",
       "url": "posts/home-organization-ideas.html",
       "category": "Renter-Friendly Decor",
