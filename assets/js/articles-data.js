@@ -6,6 +6,32 @@
    ============================================================ */
 window.ARTICLES = [
   {
+      "title": "30+ January Cleaning Checklist Ideas 2027 for Home",
+      "url": "posts/january-cleaning-checklist.html",
+      "category": "Seasonal Home Decor",
+      "categoryUrl": "categories/seasonal-home-decor.html",
+      "image": "assets/images/january-cleaning-checklist-hero.jpg",
+      "imageAlt": "Bright freshly cleaned January home interior with a styled cleaning caddy, gleaming kitchen counter, folded white towels and clear winter daylight.",
+      "excerpt": "32 january cleaning checklist ideas for 2027 — a room-by-room deep clean for the kitchen, bathroom, bedroom, floors, windows and storage shelves.",
+      "datePublished": "2026-12-28",
+      "readTime": "About 15 min read (estimated)",
+      "keywords": "january cleaning checklist, january cleaning checklist ideas, january deep clean checklist, january home reset cleaning, winter deep cleaning checklist, room by room cleaning checklist, january declutter and clean, post holiday cleaning checklist, january home cleaning ideas, deep clean checklist for home",
+      "status": "published"
+  },
+  {
+      "title": "30+ Vintage DIY Home Decor Ideas 2027 on a Budget",
+      "url": "posts/vintage-diy-home-decor.html",
+      "category": "Handmade Home Decorations",
+      "categoryUrl": "categories/handmade-home-decorations.html",
+      "image": "assets/images/vintage-diy-home-decor-hero.jpg",
+      "imageAlt": "Cozy vintage living room with a distressed painted dresser, antique gold frames, stacked vintage suitcases, lace textiles and brass candlesticks in warm daylight.",
+      "excerpt": "32 vintage DIY home decor ideas for 2027 — thrifted dressers, antique gold frames, lace runners, enamel pitchers, old trunks and upcycled finds on a budget.",
+      "datePublished": "2026-12-28",
+      "readTime": "About 15 min read (estimated)",
+      "keywords": "vintage diy home decor ideas, vintage diy home decor, vintage home decor ideas, thrift flip home decor, antique look diy decor, distressed furniture diy, vintage farmhouse decor ideas, upcycled vintage decor, budget vintage decor, shabby chic diy decor",
+      "status": "published"
+  },
+  {
       "title": "30+ Cozy Winter Bedroom Ideas 2027 for Warm Nights",
       "url": "posts/cozy-winter-bedroom.html",
       "category": "Seasonal Home Decor",
