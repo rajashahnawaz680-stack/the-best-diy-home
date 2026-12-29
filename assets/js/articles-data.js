@@ -6,6 +6,32 @@
    ============================================================ */
 window.ARTICLES = [
   {
+      "title": "30+ Winter Home Organization Ideas 2027 for Cozy Homes",
+      "url": "posts/winter-home-organization.html",
+      "category": "Seasonal Home Decor",
+      "categoryUrl": "categories/seasonal-home-decor.html",
+      "image": "assets/images/winter-home-organization-hero.jpg",
+      "imageAlt": "Cozy organized winter home entryway with coat hooks, winter boots on a tray, a basket of throw blankets and warm daylight through the window.",
+      "excerpt": "32 winter home organization ideas for 2027 — coat hooks, boot trays, blanket baskets, firewood storage, winter bedding and pantry staples for cozy homes.",
+      "datePublished": "2026-12-29",
+      "readTime": "About 15 min read (estimated)",
+      "keywords": "winter home organization ideas, winter home organization, winter organization ideas, winter storage ideas for home, organize winter coats and boots, winter blanket storage ideas, mudroom winter organization, winter pantry organization, seasonal decor storage ideas, cozy winter home organization",
+      "status": "published"
+  },
+  {
+      "title": "30+ Dollar Store Bathroom Decor Ideas 2027 on a Budget",
+      "url": "posts/dollar-store-bathroom-decor.html",
+      "category": "Dollar Store DIY Decor",
+      "categoryUrl": "categories/dollar-store-diy-decor.html",
+      "image": "assets/images/dollar-store-bathroom-decor-hero.jpg",
+      "imageAlt": "Bright budget bathroom styled with woven baskets, glass jars, rolled white towels, framed botanical art, faux eucalyptus and a vanity tray in natural daylight.",
+      "excerpt": "32 dollar store bathroom decor ideas for 2027 — glass jars, woven baskets, vanity trays, adhesive hooks, framed prints and under-sink storage on a budget.",
+      "datePublished": "2026-12-29",
+      "readTime": "About 15 min read (estimated)",
+      "keywords": "dollar store bathroom decor ideas, dollar store bathroom decor, dollar store bathroom organization, budget bathroom decor ideas, small bathroom storage ideas, dollar store bathroom storage, bathroom vanity organization, renter friendly bathroom decor, cheap bathroom makeover ideas, bathroom decor on a budget",
+      "status": "published"
+  },
+  {
       "title": "30+ January Cleaning Checklist Ideas 2027 for Home",
       "url": "posts/january-cleaning-checklist.html",
       "category": "Seasonal Home Decor",
