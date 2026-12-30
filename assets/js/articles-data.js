@@ -6,6 +6,32 @@
    ============================================================ */
 window.ARTICLES = [
   {
+      "title": "30+ Winter Bathroom Decor Ideas 2027 for Cozy Homes",
+      "url": "posts/winter-bathroom-decor.html",
+      "category": "Seasonal Home Decor",
+      "categoryUrl": "categories/seasonal-home-decor.html",
+      "image": "assets/images/winter-bathroom-decor-hero.jpg",
+      "imageAlt": "Cozy winter bathroom with a white bathtub, wooden bath caddy with a lit candle, plush cream towels, eucalyptus and warm brass fittings.",
+      "excerpt": "32 winter bathroom decor ideas for 2027 — plush towels, eucalyptus showers, bath caddies, candles, brass taps, wood accents and cozy winter textiles.",
+      "datePublished": "2026-12-30",
+      "readTime": "About 15 min read (estimated)",
+      "keywords": "winter bathroom decor ideas, winter bathroom decor, cozy winter bathroom, winter bathroom styling, bathroom winter decor, cozy bathroom ideas winter, winter spa bathroom, eucalyptus shower decor, winter towels bathroom, warm bathroom decor",
+      "status": "published"
+  },
+  {
+      "title": "30+ Rustic Home Decor Ideas 2027 for a Cozy Look",
+      "url": "posts/rustic-home-decor.html",
+      "category": "Handmade Home Decorations",
+      "categoryUrl": "categories/handmade-home-decorations.html",
+      "image": "assets/images/rustic-home-decor-hero.jpg",
+      "imageAlt": "Cozy rustic living room with a stone fireplace, chunky timber mantel, linen sofa with plaid wool throws, woven baskets and warm daylight.",
+      "excerpt": "32 rustic home decor ideas for 2027 — reclaimed wood shelves, stone fireplaces, woven baskets, linen cushions, leather, terracotta and warm metals.",
+      "datePublished": "2026-12-30",
+      "readTime": "About 15 min read (estimated)",
+      "keywords": "rustic home decor ideas, rustic home decor, rustic decor ideas, cozy rustic home, rustic living room decor, farmhouse rustic decor, reclaimed wood decor, rustic bedroom decor, rustic kitchen decor, rustic home styling",
+      "status": "published"
+  },
+  {
       "title": "30+ Winter Home Organization Ideas 2027 for Cozy Homes",
       "url": "posts/winter-home-organization.html",
       "category": "Seasonal Home Decor",
