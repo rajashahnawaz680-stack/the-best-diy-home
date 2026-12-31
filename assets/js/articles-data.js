@@ -6,6 +6,32 @@
    ============================================================ */
 window.ARTICLES = [
   {
+      "title": "30+ Winter Porch Decor Ideas 2027 for Cozy Homes",
+      "url": "posts/winter-porch-decor.html",
+      "category": "Seasonal Home Decor",
+      "categoryUrl": "categories/seasonal-home-decor.html",
+      "image": "assets/images/winter-porch-decor-hero.jpg",
+      "imageAlt": "Cozy winter front porch with evergreen planters, rocking chairs with plaid throws, glowing lanterns, layered doormats and soft string lights.",
+      "excerpt": "32 winter porch decor ideas for 2027 — evergreen planters, lantern clusters, plaid throws, layered doormats, rocking chairs, string lights and firewood.",
+      "datePublished": "2026-12-31",
+      "readTime": "About 15 min read (estimated)",
+      "keywords": "winter porch decor ideas, winter porch decor, cozy winter porch, winter front porch ideas, winter porch decorating, evergreen porch planters, winter porch lanterns, plaid porch decor, winter entryway decor, cozy porch ideas winter",
+      "status": "published"
+  },
+  {
+      "title": "30+ Kitchen Decor Ideas 2027 on a Budget",
+      "url": "posts/kitchen-decor.html",
+      "category": "Renter-Friendly Decor",
+      "categoryUrl": "categories/renter-friendly-decor.html",
+      "image": "assets/images/kitchen-decor-hero.jpg",
+      "imageAlt": "Bright cozy budget kitchen with open wood shelves, white dishes, potted herbs, a patterned runner rug and warm natural daylight.",
+      "excerpt": "32 kitchen decor ideas for 2027 on a budget — open shelves, peel-and-stick tiles, cafe curtains, woven baskets, herbs, runners and a cozy coffee corner.",
+      "datePublished": "2026-12-31",
+      "readTime": "About 15 min read (estimated)",
+      "keywords": "kitchen decor ideas, kitchen decor, budget kitchen decor, renter friendly kitchen decor, small kitchen decor ideas, kitchen styling ideas, cozy kitchen decor, kitchen shelf decor, kitchen counter decor, farmhouse kitchen decor",
+      "status": "published"
+  },
+  {
       "title": "30+ Winter Bathroom Decor Ideas 2027 for Cozy Homes",
       "url": "posts/winter-bathroom-decor.html",
       "category": "Seasonal Home Decor",
