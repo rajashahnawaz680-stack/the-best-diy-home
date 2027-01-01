@@ -6,6 +6,32 @@
    ============================================================ */
 window.ARTICLES = [
   {
+      "title": "30+ Valentines Table Decor Ideas 2027 for a Cozy Dinner",
+      "url": "posts/valentines-table-decor.html",
+      "category": "Seasonal Home Decor",
+      "categoryUrl": "categories/seasonal-home-decor.html",
+      "image": "assets/images/valentines-table-decor-hero.jpg",
+      "imageAlt": "Romantic Valentine's dinner table with blush roses, red taper candles, cream linen runner, heart-shaped chargers and pink napkins in warm light.",
+      "excerpt": "32 valentines table decor ideas for a cozy 2027 dinner — rose centrepieces, taper candles, heart chargers, linen runners, place settings and Galentine's tables.",
+      "datePublished": "2027-01-01",
+      "readTime": "About 15 min read (estimated)",
+      "keywords": "valentines table decor ideas, valentines table decor, valentine table setting ideas, romantic table decor valentines, valentines dinner table decor, galentines table decor, valentine centrepiece ideas, pink table decor valentines, valentine place settings, cozy valentine dinner table",
+      "status": "published"
+  },
+  {
+      "title": "30+ Cottagecore Bedroom Decor Ideas 2027 for Cozy Rooms",
+      "url": "posts/cottagecore-bedroom-decor.html",
+      "category": "Bedroom Makeover",
+      "categoryUrl": "categories/bedroom-makeover.html",
+      "image": "assets/images/cottagecore-bedroom-decor-hero.jpg",
+      "imageAlt": "Cozy cottagecore bedroom with floral bedding, lace curtains, vintage wooden furniture, a patchwork quilt and dried flowers in soft natural daylight.",
+      "excerpt": "32 cottagecore bedroom decor ideas for cozy rooms in 2027 — floral bedding, lace curtains, patchwork quilts, dried flowers, botanical prints and vintage wood.",
+      "datePublished": "2027-01-01",
+      "readTime": "About 15 min read (estimated)",
+      "keywords": "cottagecore bedroom decor ideas, cottagecore bedroom, cottagecore bedroom decor, cozy cottagecore bedroom, floral bedding cottagecore, cottagecore bedroom ideas, vintage cottage bedroom, cottage style bedroom decor, budget cottagecore decor, renter friendly cottagecore bedroom",
+      "status": "published"
+  },
+  {
       "title": "30+ Winter Porch Decor Ideas 2027 for Cozy Homes",
       "url": "posts/winter-porch-decor.html",
       "category": "Seasonal Home Decor",
