@@ -6,6 +6,32 @@
    ============================================================ */
 window.ARTICLES = [
   {
+      "title": "30+ Valentines Entryway Decor Ideas 2027 for Homes",
+      "url": "posts/valentines-entryway-decor.html",
+      "category": "Seasonal Home Decor",
+      "categoryUrl": "categories/seasonal-home-decor.html",
+      "image": "assets/images/valentines-entryway-decor-hero.jpg",
+      "imageAlt": "Romantic Valentine entryway with a console table styled with blush roses, a heart garland, arched mirror, bench with heart cushions and lanterns by the door.",
+      "excerpt": "32 valentines entryway decor ideas for homes in 2027 — console tables with roses, heart wreaths, garlands, mirrors, benches, doormats and lanterns.",
+      "datePublished": "2027-01-02",
+      "readTime": "About 15 min read (estimated)",
+      "keywords": "valentines entryway decor ideas, valentines entryway decor, valentine entryway table decor, valentine console table decor, valentine front door wreath, valentine hallway decor, pink entryway decor valentines, valentine doormat ideas, romantic entryway decor, galentine entryway decor",
+      "status": "published"
+  },
+  {
+      "title": "30+ Macrame Wall Decor Ideas 2027 for Cozy Homes",
+      "url": "posts/macrame-wall-decor.html",
+      "category": "DIY Wall Decor",
+      "categoryUrl": "categories/diy-wall-decor.html",
+      "image": "assets/images/macrame-wall-decor-hero.jpg",
+      "imageAlt": "Cozy living room wall with a large cream macrame wall hanging above a linen sofa, wooden dowel, long fringe, plants and warm natural daylight.",
+      "excerpt": "32 macrame wall decor ideas for cozy homes in 2027 — boho wall hangings, tapestries, feathers, mandalas, plant hangers and beginner DIY knots.",
+      "datePublished": "2027-01-02",
+      "readTime": "About 15 min read (estimated)",
+      "keywords": "macrame wall decor ideas, macrame wall hanging, boho macrame wall decor, DIY macrame wall hanging, macrame tapestry ideas, macrame feather wall decor, macrame plant hanger wall, macrame mandala wall decor, macrame bedroom wall decor, macrame wall decor 2027",
+      "status": "published"
+  },
+  {
       "title": "30+ Valentines Table Decor Ideas 2027 for a Cozy Dinner",
       "url": "posts/valentines-table-decor.html",
       "category": "Seasonal Home Decor",
