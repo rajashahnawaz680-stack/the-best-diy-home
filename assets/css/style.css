@@ -682,3 +682,10 @@ form button:hover{background:var(--green-dark)}
 @media (max-width:480px){
   .article-wrap h1{font-size:1.55rem}
 }
+
+/* Mobile article idea images (owner, 2027-01-02): laptop unchanged;
+   on mobile keep the same width, show the image taller (near full
+   screen height), full image visible — no crop, no cut. */
+@media (max-width:640px){
+  .article-photo img{width:100%;height:min(88svh,165vw);object-fit:fill}
+}
